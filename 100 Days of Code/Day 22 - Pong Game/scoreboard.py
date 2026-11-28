@@ -15,9 +15,9 @@ class Scoreboard(Turtle):
 
     def update_score(self):
         self.clear()
-        self.goto(-100, 200)
+        self.goto(-100, 250)
         self.write(f"Score: {self.l_score}", align=ALIGNMENT, font=FONT)
-        self.goto(100, 200)
+        self.goto(100, 250)
         self.write(f"Score: {self.r_score}", align=ALIGNMENT, font=FONT)
 
     def l_point(self):
